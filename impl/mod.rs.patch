@@ -1,0 +1,13 @@
+﻿--- a/crates/larp-hle/src/modules/mod.rs
++++ b/crates/larp-hle/src/modules/mod.rs
+@@
+ pub mod xstore;
+ pub mod xsystem;
+ pub mod xuser;
++pub mod presence;
+@@
+     let mut all = vec![
+         kernel::module(),
+         xgameruntime::module(),
++        presence::module(),
+         gameinput::module(),

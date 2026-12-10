@@ -1,0 +1,15 @@
+Presence bridge integration (staged)
+- Aggiunge modulo larp-hle `presence` (stub XblPresenceSetPresenceAsync/GetPresenceAsync/GetPresenceResult).
+- Scrive stato/log locale:
+  - %LOCALAPPDATA%\Larp\presence\presence_state.json (override LARP_PRESENCE_STATE_FILE)
+  - %LOCALAPPDATA%\Larp\presence\presence_bridge.log (override LARP_PRESENCE_LOG_FILE)
+- Nessuna console/GUI, nessuna rete Microsoft/Xbox Live.
+
+Sicurezza
+- Scrittura atomica JSON.
+- Nessun comando shell, nessun input remoto.
+- Log solo locale per debug.
+
+Da completare con evidenza runtime
+- Mappare richPresence id/scid/params reali -> nome missione/stato giocatore.
+- Confermare signature complete tramite log/catture reali prima di ampliamento.

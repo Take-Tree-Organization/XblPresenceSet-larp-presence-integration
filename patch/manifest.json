@@ -1,0 +1,26 @@
+﻿[
+    {
+        "relative":  "crates/larp-hle/src/modules/xgameruntime.rs",
+        "source":  "D:\\Users\\hybrid2391\\Tools\\larp-1.3.0\\crates\\larp-hle\\src\\modules\\xgameruntime.rs",
+        "snapshot":  "C:\\Users\\hybrid2391\\Desktop\\larp-presence-integration\\scripts\\..\\patch\\crates__larp-hle__src__modules__xgameruntime.rs",
+        "sha256":  "d4a4fb60f9d253a52b6aee1fbe731b22f22ac043d5a317cf34b9a4165c3d62af"
+    },
+    {
+        "relative":  "crates/larp-hle/src/modules/xuser.rs",
+        "source":  "D:\\Users\\hybrid2391\\Tools\\larp-1.3.0\\crates\\larp-hle\\src\\modules\\xuser.rs",
+        "snapshot":  "C:\\Users\\hybrid2391\\Desktop\\larp-presence-integration\\scripts\\..\\patch\\crates__larp-hle__src__modules__xuser.rs",
+        "sha256":  "c07a2961b0e7733e7ab279c13e3bb1d65a78f292782f1268b3e7e2eb8ab1a5eb"
+    },
+    {
+        "relative":  "crates/larp-hle/src/modules/xgame.rs",
+        "source":  "D:\\Users\\hybrid2391\\Tools\\larp-1.3.0\\crates\\larp-hle\\src\\modules\\xgame.rs",
+        "snapshot":  "C:\\Users\\hybrid2391\\Desktop\\larp-presence-integration\\scripts\\..\\patch\\crates__larp-hle__src__modules__xgame.rs",
+        "sha256":  "158306e9765a591726e254c76357bbf888bda8a0140cb75afac5070503e2e83f"
+    },
+    {
+        "relative":  "crates/larp-hle/src/modules/mod.rs",
+        "source":  "D:\\Users\\hybrid2391\\Tools\\larp-1.3.0\\crates\\larp-hle\\src\\modules\\mod.rs",
+        "snapshot":  "C:\\Users\\hybrid2391\\Desktop\\larp-presence-integration\\scripts\\..\\patch\\crates__larp-hle__src__modules__mod.rs",
+        "sha256":  "e1f337361903ff85f6c352cacac269bdee789b4d2387802552106388b18c7bc3"
+    }
+]
