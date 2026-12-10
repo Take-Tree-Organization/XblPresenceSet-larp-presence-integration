@@ -25,7 +25,7 @@ impl Default for PresenceState {
     fn default() -> Self {
         Self {
             active: false,
-            details: "Erion".to_string(),
+            details: "ByteStalker00".to_string(),
             state: "Offline".to_string(),
             rich_presence_id: String::new(),
             scid: String::new(),

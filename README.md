@@ -7,7 +7,7 @@ Staging **non invasivo** per emulare **Rich Presence** (contratto XblPresence os
 ## Biografia del progetto
 **XblPresenceSet-larp-presence-integration** nasce dall’analisi del comportamento di presence osservato (XblPresence) con l’obiettivo di replicarlo in ambiente locale su Windows 11, in modo sicuro e verificabile. Il progetto fa parte del lavoro di ricerca/sperimentazione di **Take Tree Organization** su tooling, emulazione e integrazione locale: l’approccio è evidence-first (log reali, nessuna missione/stato inventato) e privacy-first (nessun dato in uscita dal PC).
 
-- Autore: **Erion (ByteStalker00 / Take Tree Organization)**
+- Autore: **ByteStalker00 (hybrid2391 / Take Tree Organization)**
 - Organizzazione: https://github.com/Take-Tree-Organization
 - Licenza: MIT
 
@@ -69,4 +69,4 @@ File locali (default, sovrascrivibili via env):
 Suggerimenti e segnalazioni sono benvenuti tramite **Issues** (note/consigli). Le modifiche al codice sono gestite dai maintainer dell’organizzazione.
 
 ## Licenza
-MIT — vedi [`LICENSE`](./LICENSE). Copyright (c) 2026 Erion.
+MIT — vedi [`LICENSE`](./LICENSE). Copyright (c) 2026 ByteStalker00.
